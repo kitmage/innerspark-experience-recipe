@@ -11,18 +11,20 @@ The default Categories are Winter, Spring, Summer, and Autumn. There are no defa
 
 ## Confirm Variables
 Here are the variables which must be declared before making a new Seasonal Experience Product.
-1. Title
-2. Category
-3. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
-4. Membership Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
-5. Number of child posts
-6. Titles for child posts
-7. Purchasing Discount granted to members (product category, discount type, and amount)
+1. Post Title
+3. Post Category
+4. Product Price
+5. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
+6. Membership Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
+7. Number of child posts
+8. Titles for child posts
+9. Purchasing Discount granted to members (product category, discount type, and amount)
 
+## Build the Backend
 1. Create a new Seasonal Experience post (parent post) with the appropriate title, category, and featured image, published in Private status.
 
 2. Create a number of child posts with the same category as the parent post, scheduled to be published weekly through to the Membership Period.
 
-3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepended (eg "Holding Winter" -> "Experience Holding Winter").
+3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access and length manual and unlimited by default. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
 
-4. 
+4. Create
