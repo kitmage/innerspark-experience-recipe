@@ -20,6 +20,8 @@ Here are the variables which must be declared before making a new Seasonal Exper
 8. Titles for child posts
 9. Purchasing Discount granted to members (product category, discount type, and amount)
 
+For each run, the user should provide these details. If any details are unclear, get clarification before executing the run.
+
 ## Build the Backend
 1. Create a new Seasonal Experience post (parent post) with the appropriate title, category, and featured image, published in Private status.
 
