@@ -33,4 +33,4 @@ For each run, the user should provide these details. If any details are unclear,
 
 5. Create a WooCommerce Product (simple, virtual, title = Seasonal Experience parent post title) with the price declared in this run's context, and the product categories wisdom-practice and seasonal-experience. Purchase grants access to the Membership Plan created for this run. Purchase of the product force-subscribes the customer as an active contact in the relevant FluentCRM Tag (which is a setting on the WooCommerce product). The catalog visibility should be Hidden by default.
 
-6. For the Product, Parent and Child Posts created in this run, assign each a unique Featured Image from a CC0 or royalty-free source such as https://pexels.com
+6. For the Product, Parent and Child Posts created in this run, assign each a unique horizontal-orientation Featured Image from a CC0 or royalty-free source such as https://pexels.com
