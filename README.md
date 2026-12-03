@@ -10,7 +10,7 @@ Taxonomies = seasonal_experience_category, seasonal_experience_tag
 The default Categories are Winter, Spring, Summer, and Autumn. There are no default Tags. Check the current taxonomy terms for the most up to date list.
 
 ## Confirm Variables
-Here are the variables which must be declared before making a new Seasonal Experience Product.
+Here are the variables which must be declared before making a new Seasonal Experience Product:
 1. Post Title
 2. Post Category
 3. Product Price
