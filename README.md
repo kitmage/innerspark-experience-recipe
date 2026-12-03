@@ -25,7 +25,7 @@ For each run, the user should provide these details. If any details are unclear,
 ## Build the Backend
 1. Create a new Seasonal Experience post (parent post) with the appropriate title, category, and featured image, published in Private status.
 
-2. Create a number of child posts with the same category as the parent post, scheduled to be published weekly through to the Membership Period.
+2. Create a number of child posts with the same category as the parent post, scheduled to be published weekly through to the Experience Period.
 
 3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access as manual and length as fixed dates from the start of the Enrollment Period to two weeks after the Experience Period ends. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
 
