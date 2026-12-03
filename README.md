@@ -27,7 +27,7 @@ For each run, the user should provide these details. If any details are unclear,
 
 2. Create a number of child posts with the same category as the parent post, scheduled to be published weekly through to the Experience Period.
 
-3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access as manual and length as fixed dates from the start of the Enrollment Period to two weeks after the Experience Period ends. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
+3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access as manual (it will update when the Product is made in a later step) and length as fixed dates from the start of the Enrollment Period to two weeks after the Experience Period ends. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
 
 4. Create a FluentCRM List named with the Seasonal Experience parent post title followed by the current year.
 
