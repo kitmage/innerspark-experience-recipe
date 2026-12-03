@@ -12,13 +12,13 @@ The default Categories are Winter, Spring, Summer, and Autumn. There are no defa
 ## Confirm Variables
 Here are the variables which must be declared before making a new Seasonal Experience Product.
 1. Post Title
-3. Post Category
-4. Product Price
-5. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
-6. Experience Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
-7. Number of child posts
-8. Titles for child posts
-9. Purchasing Discount granted to members (product category, discount type, and amount)
+2. Post Category
+3. Product Price
+4. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
+5. Experience Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
+6. Number of child posts
+7. Titles for child posts
+8. Purchasing Discount granted to members (product category, discount type, and amount)
 
 For each run, the user should provide these details. If any details are unclear, get clarification before executing the run.
 
