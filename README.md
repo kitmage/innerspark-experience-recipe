@@ -27,6 +27,6 @@ Here are the variables which must be declared before making a new Seasonal Exper
 
 3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access and length manual and unlimited by default. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
 
-4. Create a WooCommerce Product (simple, virtual, title = Seasonal Experience parent post title) with the price declared in this run's context, and the product categories wisdom-practice and seasonal-experience. Purchase grants access to the Membership Plan created for this run.
+4. Create a FluentCRM List named with the Seasonal Experience parent post title followed by the current year.
 
-5. 
+5. Create a WooCommerce Product (simple, virtual, title = Seasonal Experience parent post title) with the price declared in this run's context, and the product categories wisdom-practice and seasonal-experience. Purchase grants access to the Membership Plan created for this run. Purchase of the product force-subscribes the customer as an active contact in the relevant FluentCRM List.
