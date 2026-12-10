@@ -42,10 +42,10 @@ The perennial sales page for the seasonal experiences is /seasonal-experiences. 
 Inside that template there are shortcodes that reference the existing expereince's WC Product ID:
 [magic_meta id="1234" key="post_title" ]
 [magic_meta id="1234" key="featured_image" size="large"]
+[magic_meta id="1234" key="description"]
+[add_to_cart id="1234" show_price="true"]
 
 ## Disabling Purchases and Closing Enrollment
 After the enrollment period closes, the user will manually update the product status as Draft. They will then set the template in the sales page to hidden, and they will reveal or create the "sorry, enrollment closed" message.
-[magic_meta id="1234" key="description"]
-[add_to_cart id="1234" show_price="true"]
 
 Replace the existing id with the id for the current experience. The admin may have the Elementor Template in a hidden condition on the live page, which is fine and you should leave it as-is, just update the id number in the template itself and inform the user that they need to "unhide" the template.
