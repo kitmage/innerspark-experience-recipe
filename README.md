@@ -40,7 +40,7 @@ For each run, the user should provide these details. If any details are unclear,
 The perennial sales page for the seasonal experiences is /seasonal-experiences. On that page is embedded [elementor-template id="1450"]
 
 Inside that template there are shortcodes that reference the existing expereince's WC Product ID:
-[magic_meta id="1234" key="post_title" ]​
+[magic_meta id="1234" key="post_title" ]
 [magic_meta id="1234" key="featured_image" size="large"]
 [magic_meta id="1234" key="description"]
 [add_to_cart id="1234" show_price="true"]
