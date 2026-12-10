@@ -45,4 +45,4 @@ Inside that template there are shortcodes that reference the existing expereince
 [magic_meta id="1234" key="description"]
 [add_to_cart id="1234" show_price="true"]
 
-Replace the existing id with the id for the current experience. The admin may have the Elementor Template in a hidden condition on the live page, which is fine and you should leave it as-is, just update the id number in the template itself.
+Replace the existing id with the id for the current experience. The admin may have the Elementor Template in a hidden condition on the live page, which is fine and you should leave it as-is, just update the id number in the template itself and inform the user that they need to "unhide" the template.
