@@ -23,7 +23,7 @@ Here are the variables which must be declared before making a new Seasonal Exper
 For each run, the user should provide these details. If any details are unclear, get clarification before executing the run.
 
 ## Build the Backend
-1. Create a new Seasonal Experience post (parent post) with the appropriate title, category, and featured image, published in Private status.
+1. Create a new Seasonal Experience post (parent post) with the appropriate title, category, and featured image, published in Published status.
 
 2. Create a number of child posts with the same category as the parent post, scheduled to be published weekly through to the Experience Period.
 
