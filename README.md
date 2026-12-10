@@ -34,3 +34,6 @@ For each run, the user should provide these details. If any details are unclear,
 5. Create a WooCommerce Product (simple, virtual, title = Seasonal Experience parent post title) with the price declared in this run's context, and the product categories wisdom-practice and seasonal-experience. Purchase grants access to the Membership Plan created for this run. Purchase of the product force-subscribes the customer as an active contact in the relevant FluentCRM Tag (which is a setting on the WooCommerce product). The catalog visibility should be Hidden by default.
 
 6. For the Product, Parent and Child Posts created in this run, assign each a unique horizontal-orientation Featured Image from a CC0 or royalty-free source such as https://pexels.com
+
+## Update the Frontend
+The perennial sales page for the seasonal experiences is /seasonal-experiences. On that page there are shortcodes that reference the current expereince's WC Product ID, such as [magic_meta id="1234" key="post_title" ]​ and [add_to_cart id="1234" show_price="true"]. Replace the existing id with the id for the current experience.
