@@ -2,7 +2,7 @@
 
 A Seasonal Experience (or Seasonal Experience Product) refers to content published under a custom post type to which access is sold via WooCommerce Memberships. Each membership is available for purchase beginning and ending on given dates known as the Enrollment Period.
 
-Child posts which are restricted under this Membership are published weekly for a duration known as the Experience Period. Membership expires two weeks after the Experience Period concludes.
+Child posts which are restricted under this Membership are published weekly for a duration known as the Experience Period. The Experience Period ends one week after the final child post is published. Membership expires one week after the Experience Period ends.
 
 Post type = seasonal_experience
 Taxonomies = seasonal_experience_category, seasonal_experience_tag
@@ -16,7 +16,7 @@ Here are the variables which must be declared before making a new Seasonal Exper
 3. Product Price
 4. Product Description (ideally rich text with H3s)
 5. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
-6. Experience Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
+6. Experience Period Start (the first child post is published) and End (one week after the final child post is published) dates. Membership expires one week after the Experience Period ends, which is two weeks after the final child post is published.
 7. Number of child posts
 8. Titles for child posts
 9. Purchasing Discount granted to members (product category, discount type, and amount)
@@ -28,7 +28,7 @@ For each run, the user should provide these details. If any details are unclear,
 
 2. Create a number of child posts with the same category as the parent post, scheduled to be published weekly through to the Experience Period.
 
-3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access as manual (it will update when the Product is made in a later step) and length as fixed dates from the start of the Enrollment Period to two weeks after the Experience Period ends. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
+3. Create a new WooCommerce Membership Plan with the same title as the Seasonal Experience parent post, plus the word Experience prepend (eg "Holding Winter" -> "Experience Holding Winter"). Leave access as manual (it will update when the Product is made in a later step) and length as fixed dates from the start of the Enrollment Period to one week after the Experience Period ends. Under the Membership Plan's Restrict Content create a rule to restrict the parent and child posts associated with this Experience (accessible immediately). Set the Purchasing Discounts granted as defined in the variables declared in this run's context. Set the Members Area to include only Content and Discounts.
 
 4. Create a FluentCRM Tag named with the Seasonal Experience parent post title followed by the current year.
 
@@ -42,6 +42,9 @@ The perennial sales page for the seasonal experiences is /seasonal-experiences. 
 Inside that template there are shortcodes that reference the existing expereince's WC Product ID:
 [magic_meta id="1234" key="post_title" ]
 [magic_meta id="1234" key="featured_image" size="large"]
+
+## Disabling Purchases and Closing Enrollment
+After the enrollment period closes, the user will manually update the product status as Draft. They will then set the template in the sales page to hidden, and they will reveal or create the "sorry, enrollment closed" message.
 [magic_meta id="1234" key="description"]
 [add_to_cart id="1234" show_price="true"]
 
