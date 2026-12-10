@@ -14,11 +14,12 @@ Here are the variables which must be declared before making a new Seasonal Exper
 1. Post Title
 2. Post Category
 3. Product Price
-4. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
-5. Experience Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
-6. Number of child posts
-7. Titles for child posts
-8. Purchasing Discount granted to members (product category, discount type, and amount)
+4. Product Description (ideally rich text with H3s)
+5. Enrollment Period Start (product is available for purchase) and End (product cannot be purchased) dates
+6. Experience Period Start (first child post is published) and End (two weeks after final child post is published, when the WooCommerce Membership expires) dates
+7. Number of child posts
+8. Titles for child posts
+9. Purchasing Discount granted to members (product category, discount type, and amount)
 
 For each run, the user should provide these details. If any details are unclear, get clarification before executing the run.
 
